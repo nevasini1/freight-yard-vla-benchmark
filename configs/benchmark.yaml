@@ -1,0 +1,6 @@
+seed: 10000
+episodes: 100
+split: test
+image_size: 64
+horizon: 10
+max_steps: 300

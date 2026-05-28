@@ -1,0 +1,9 @@
+device: auto
+batch_size: 16
+epochs: 20
+lr: 3.0e-4
+weight_decay: 1.0e-5
+image_size: 64
+horizon: 10
+num_workers: 0
+val_every: 1

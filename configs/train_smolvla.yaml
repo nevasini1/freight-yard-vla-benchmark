@@ -1,0 +1,6 @@
+# Optional GPU fine-tune of SmolVLA via LeRobot.
+# Not used in the CPU/MPS path. See README "Optional: full SmolVLA fine-tuning".
+policy_path: lerobot/smolvla_base
+batch_size: 4
+steps: 2000
+device: cuda

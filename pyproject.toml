@@ -1,0 +1,31 @@
+[project]
+name = "freight-vla"
+version = "0.1.0"
+description = "Closed-loop VLA benchmark for autonomous freight-yard maneuvers"
+requires-python = ">=3.10"
+dependencies = [
+    "torch>=2.0",
+    "numpy>=1.24",
+    "gymnasium>=0.29",
+    "pandas>=2.0",
+    "matplotlib>=3.7",
+    "pillow>=10.0",
+    "pyyaml>=6.0",
+    "tqdm>=4.65",
+]
+
+[project.optional-dependencies]
+test = ["pytest>=7.0"]
+lerobot = ["lerobot"]
+vlm = ["transformers", "open_clip_torch"]
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["freight_vla*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
